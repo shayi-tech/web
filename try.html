@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shane Karylle Tolentino Garcia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a2a6c 0%, #2a4a9c 50%, #4a7abc 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(74, 122, 188, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -200px;
+            right: -200px;
+            z-index: 0;
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(42, 74, 156, 0.4) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -150px;
+            left: -150px;
+            z-index: 0;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 30px;
+            max-width: 1400px;
+            width: 100%;
+            min-height: 600px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            overflow: hidden;
+            box-shadow: 0 30px 90px rgba(0, 0, 0, 0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        .left-section {
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(240, 245, 255, 1) 100%);
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border: 3px solid #2a4a9c;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 40px;
+            background: white;
+            color: #2a4a9c;
+            box-shadow: 0 5px 15px rgba(42, 74, 156, 0.2);
+        }
+
+        .welcome-text {
+            border: 2px solid #2a4a9c;
+            padding: 10px 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-size: 18px;
+            width: fit-content;
+            background: white;
+            color: #2a4a9c;
+            box-shadow: 0 3px 10px rgba(42, 74, 156, 0.1);
+        }
+
+        .name-container {
+            margin-bottom: 40px;
+        }
+
+        .name-box {
+            border: 2px solid #2a4a9c;
+            padding: 15px 25px;
+            margin: 10px 0;
+            font-size: 24px;
+            font-weight: bold;
+            display: inline-block;
+            background: white;
+            color: #1a2a6c;
+            box-shadow: 0 3px 10px rgba(42, 74, 156, 0.15);
+        }
+
+        .name-box:nth-child(2) {
+            margin-left: 100px;
+        }
+
+        .name-box:nth-child(3) {
+            margin-left: 30px;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 30px;
+            margin-top: auto;
+        }
+
+        .nav-btn {
+            border: 2px solid #2a4a9c;
+            padding: 15px 40px;
+            border-radius: 50px;
+            background: white;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: #2a4a9c;
+            box-shadow: 0 5px 15px rgba(42, 74, 156, 0.15);
+        }
+
+        .nav-btn:hover {
+            background: linear-gradient(135deg, #2a4a9c 0%, #4a7abc 100%);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(42, 74, 156, 0.3);
+        }
+
+        .right-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #4a7abc 100%);
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .right-section::before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(74, 122, 188, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            z-index: 0;
+        }
+
+        .right-section::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(26, 42, 108, 0.4) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -80px;
+            left: -80px;
+            z-index: 0;
+        }
+
+        .contact-btn {
+            border: 2px solid white;
+            padding: 12px 35px;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.95);
+            align-self: flex-end;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: #2a4a9c;
+            z-index: 1;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-btn:hover {
+            background: white;
+            color: #1a2a6c;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .image-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            max-width: 400px;
+            aspect-ratio: 1;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #666;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .achievement-btn {
+            position: absolute;
+            bottom: 60px;
+            right: 60px;
+            border: 2px solid white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.95);
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: #2a4a9c;
+            z-index: 1;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .achievement-btn:hover {
+            background: white;
+            color: #1a2a6c;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .diagonal-lines {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 200px;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .diagonal-line {
+            position: absolute;
+            width: 3px;
+            height: 120%;
+            background: linear-gradient(to bottom, rgba(42, 74, 156, 0.3), rgba(42, 74, 156, 0.1));
+            top: -10%;
+            transform: rotate(-25deg);
+        }
+
+        .diagonal-line:nth-child(1) {
+            left: 40px;
+        }
+
+        .diagonal-line:nth-child(2) {
+            left: 80px;
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .diagonal-lines {
+                display: none;
+            }
+
+            .achievement-btn {
+                position: static;
+                margin-top: 30px;
+                align-self: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .left-section,
+            .right-section {
+                padding: 40px 30px;
+            }
+
+            .nav-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-btn,
+            .contact-btn,
+            .achievement-btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .name-box {
+                font-size: 20px;
+            }
+
+            .name-box:nth-child(2),
+            .name-box:nth-child(3) {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="logo" data-role="logo">
+                S<br>LOGO
+            </div>
+
+            <div data-role="welcome">
+                <div class="welcome-text">Hi! Welcome to my page</div>
+            </div>
+
+            <div class="name-container" data-role="name">
+                <div class="name-box">SHANE KARYLLE</div>
+                <div class="name-box">TOLENTINO</div>
+                <div class="name-box">GARCIA</div>
+            </div>
+
+            <div class="nav-buttons" data-role="navigation">
+                <button class="nav-btn" data-role="about-btn">ABOUT</button>
+                <button class="nav-btn" data-role="hobbies-btn">HOBBIES</button>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <button class="contact-btn" data-role="contact-btn">CONTACTS</button>
+
+            <div class="image-container" data-role="image-container">
+                <div class="image-placeholder">
+                    <img src="shane1.jpg" alt="Shane Karylle Tolentino Garcia" onerror="this.parentElement.innerHTML='IMAGE HERE'">
+                </div>
+            </div>
+
+            <button class="achievement-btn" data-role="achievement-btn">ACHIEVEMENTSS</button>
+        </div>
+
+        <div class="diagonal-lines" data-role="decoration">
+            <div class="diagonal-line"></div>
+            <div class="diagonal-line"></div>
+        </div>
+    </div>
+
+    <script>
+        // Add click handlers for buttons
+        document.querySelectorAll('.nav-btn, .contact-btn, .achievement-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                alert(`${this.textContent} section - Coming soon!`);
+            });
+        });
+    </script>
+</body>
+</html>

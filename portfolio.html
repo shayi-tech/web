@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shane Karylle Tolentino Garcia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #4a7abc 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -200px;
+            right: 10%;
+            z-index: 0;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -100px;
+            left: 5%;
+            z-index: 0;
+            animation: float 15s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(30px, 30px); }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 40px;
+            max-width: 1400px;
+            width: 100%;
+            min-height: 650px;
+            display: grid;
+            grid-template-columns: 45% 55%;
+            overflow: hidden;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .left-section {
+            padding: 70px 60px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 48px;
+            margin-bottom: 50px;
+            background: linear-gradient(135deg, #2a5298 0%, #4a7abc 100%);
+            color: white;
+            box-shadow: 0 10px 30px rgba(42, 82, 152, 0.3);
+            font-family: 'Playfair Display', serif;
+            letter-spacing: -2px;
+        }
+
+        .welcome-text {
+            padding: 0;
+            margin-bottom: 35px;
+            font-size: 20px;
+            font-weight: 300;
+            color: #4a7abc;
+            letter-spacing: 0.5px;
+        }
+
+        .name-container {
+            margin-bottom: 50px;
+        }
+
+        .name-display {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 900;
+            line-height: 1.2;
+            color: #1e3c72;
+            letter-spacing: -1px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .name-first {
+            display: block;
+            background: linear-gradient(135deg, #1e3c72 0%, #4a7abc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .name-middle {
+            display: block;
+            font-size: 42px;
+            margin-left: 20px;
+            opacity: 0.9;
+        }
+
+        .name-last {
+            display: block;
+            font-size: 38px;
+            font-weight: 700;
+            margin-left: 10px;
+            opacity: 0.85;
+        }
+
+        .nav-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: auto;
+        }
+
+        .nav-btn {
+            border: none;
+            padding: 16px 42px;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #2a5298 0%, #4a7abc 100%);
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            box-shadow: 0 8px 20px rgba(42, 82, 152, 0.25);
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(42, 82, 152, 0.4);
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+        }
+
+        .right-section {
+            background: linear-gradient(135deg, #2a5298 0%, #4a7abc 100%);
+            padding: 70px 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .right-section::before {
+            content: '';
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -100px;
+            right: -80px;
+            z-index: 0;
+        }
+
+        .right-section::after {
+            content: '';
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(30, 60, 114, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -60px;
+            left: -60px;
+            z-index: 0;
+        }
+
+        .contact-btn {
+            border: none;
+            padding: 14px 40px;
+            border-radius: 50px;
+            background: white;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: #2a5298;
+            z-index: 1;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 0.5px;
+            margin-bottom: 40px;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+            background: #f0f5ff;
+        }
+
+        .image-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+            width: 100%;
+        }
+
+        .image-wrapper {
+            width: 100%;
+            max-width: 420px;
+            aspect-ratio: 1;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            position: relative;
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.5);
+            font-weight: 300;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .right-section {
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .left-section,
+            .right-section {
+                padding: 50px 35px;
+            }
+
+            .nav-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-btn,
+            .contact-btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .name-display {
+                font-size: 36px;
+            }
+
+            .name-middle {
+                font-size: 32px;
+            }
+
+            .name-last {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="logo" data-role="logo">S</div>
+
+            <div data-role="welcome">
+                <div class="welcome-text">Hi! Welcome to my page</div>
+            </div>
+
+            <div class="name-container" data-role="name">
+                <div class="name-display">
+                    <span class="name-first">SHANE KARYLLE</span>
+                    <span class="name-middle">TOLENTINO</span>
+                    <span class="name-last">GARCIA</span>
+                </div>
+            </div>
+
+            <div class="nav-buttons" data-role="navigation">
+                <button class="nav-btn" data-role="about-btn">ABOUT</button>
+                <button class="nav-btn" data-role="hobbies-btn">HOBBIES</button>
+                <button class="nav-btn" data-role="achievements-btn">ACHIEVEMENTS</button>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <button class="contact-btn" data-role="contact-btn">CONTACTS</button>
+
+            <div class="image-container" data-role="image-container">
+                <div class="image-wrapper">
+                    <img src="shane1.jpg" alt="Shane Karylle Tolentino Garcia" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'>IMAGE HERE</div>';">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.nav-btn, .contact-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                alert(`${this.textContent} section - Coming soon!`);
+            });
+        });
+    </script>
+</body>
+</html>
